@@ -482,6 +482,8 @@ A simple list with rough categorizations.
 
 ## Movies & Television
 
+- [cinemagrain](https://www.youtube.com/@cinemagrain) With this channel I want to go deep into everything around analog film.
+  I used to work in a Motion Picture Film laboratory and enjoy teaching people.
 - [History Buffs](https://www.youtube.com/c/HistoryBuffsLondon) Reviews of so called historical movies about what they got right and wrong.
 - [InDepthCine](https://www.youtube.com/@InDepthCine) I make videos that balance creative thought with technical filmmaking concepts - the kind of content which I wished I'd watched before stepping onto a film set for the first time.
 - [Nerdstalgic](https://www.youtube.com/@Nerdstalgic) Welcome to Nerdstalgic! Deep dives, breakdowns and in-depth video essays of all your favorite movies and TV shows from today AND yesterday!
