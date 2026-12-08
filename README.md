@@ -610,6 +610,7 @@ A simple list with rough categorizations.
 - [Tobi](https://www.youtube.com/@GameofTobi) Gameboy and SNES Mario 3D and more
 - [Unbroken Software, LLC](https://www.youtube.com/@UnbrokenSoftwareLLC) Unbroken Software is a development company best known for creating LaunchBox, a box-art-based frontend for DOSBox, emulation, and Windows games.
 - [Vitor Vilela](https://www.youtube.com/@HackerVilela) Welcome to my channel. I upload random videos, usually related to SNES ROM hacking.
+- [Video Game Esoterica](https://www.youtube.com/@VideoGameEsoterica)
 - [WhitePointerGaming](https://www.youtube.com/@WhitePointerGaming) Some retro hardware analysis and other game play design.
 - [Xyphoe](https://www.youtube.com/@Xyphoe) I'm a retro gamer and Amstrad fanatic! I love creating longplay & review videos especially for the Amstrad CPC, but I cover other retro systems too with features, documentaries, longplays, reviews and more! Every Friday at 9pm is my weekly live stream called the "AMSTREAM" - which is the home for the Amstrad fans but all gamers are welcome to our vibrant, friendly and welcoming community! You can also find me streaming on Twitch Monday to Thursday evenings!
 - [Xygor](https://www.youtube.com/@Xygor) I'm a retro gaming fanatic! I review retro games, dive deeper into individual games through my storyline summaries, and revive all the nostalgia of my childhood. Basically, I bring the best games of the past to light again!
