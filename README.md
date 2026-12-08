@@ -459,6 +459,7 @@ A simple list with rough categorizations.
 - [Tasting History](https://www.youtube.com/@TastingHistory) Love Food? Can't get enough of History? Then you've come to the right place.
 - [TheBudgetMuseum](https://www.youtube.com/@TheBudgetMuseum) Welcome! I am an amateur paleontologist wishing to educate and entertain folks online by showing them the incredible world of paleontology and zoology! Looking through all of natural history, from Dinosaurs to Denisovans, and Mammoths to Manatees, I hope you learn and laugh a little while you look through The Budget Museum.
 - [The Cold War TV](https://www.youtube.com/@TheColdWarTV) The cold war after WWII and the fall of Communism
+- [thehistorysquad](https://www.youtube.com/@thehistorysquad)
 - [TheSPQRHistorian](https://www.youtube.com/@TheSPQRHistorian) Stories about ancient Rome.
 - [TodayIFoundOut](https://www.youtube.com/@TodayIFoundOut) Learning something new and interesting every day. :-)
 - [Townsends](https://www.youtube.com/@townsends) A channel dedicated to exploring the 18th Century lifestyle.
