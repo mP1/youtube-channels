@@ -262,6 +262,7 @@ A simple list with rough categorizations.
 - [Skuxxed](https://www.youtube.com/@Skuxxed) Exploring character design and gameplay systems in fighting and action games!
 - [Soda Byte](https://www.youtube.com/@sodabyte) C++, Graphics Programming, and Game Engine Development.
 - [SouthPawRacer](https://www.youtube.com/@SouthPawRacer) I'm SouthPawRacer. I'm a sim racer. I make videos about that and other stuff. The home of Super Serious Track Guides.
+- [Stalwart Fox](https://www.youtube.com/@stalwartfox/) Indie developer, making Valdrin on Steam
 - [Stefan K](https://www.youtube.com/@stefank2765)
 - [ThatGuyGlen](https://www.youtube.com/@ThatGuyGlen) I create video game documentaries that explain how your favorite games were made.
 - [Thin Matrix](https://www.youtube.com/user/ThinMatrix) Story telling game development by an indy developer.
