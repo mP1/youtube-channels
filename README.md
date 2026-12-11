@@ -464,6 +464,8 @@ A simple list with rough categorizations.
 - [TheBudgetMuseum](https://www.youtube.com/@TheBudgetMuseum) Welcome! I am an amateur paleontologist wishing to educate and entertain folks online by showing them the incredible world of paleontology and zoology! Looking through all of natural history, from Dinosaurs to Denisovans, and Mammoths to Manatees, I hope you learn and laugh a little while you look through The Budget Museum.
 - [The Cold War TV](https://www.youtube.com/@TheColdWarTV) The cold war after WWII and the fall of Communism
 - [thehistorysquad](https://www.youtube.com/@thehistorysquad)
+- [TheSportsMap](https://www.youtube.com/@TheSportsMap) Why does the Philippines play basketball when every country around it plays football? Why does India play cricket but not the sport the British loved most? Why did baseball take over Japan, Cuba and the Dominican Republic, but never Britain?
+  TheSportsMap is about why the world plays the way it does. Every country has a national sport, and almost none of them got it by accident. Behind each one there's an empire, a war, a missionary, a school, a stretch of flat land or a rainy season that tipped the balance.
 - [TheSPQRHistorian](https://www.youtube.com/@TheSPQRHistorian) Stories about ancient Rome.
 - [TodayIFoundOut](https://www.youtube.com/@TodayIFoundOut) Learning something new and interesting every day. :-)
 - [Townsends](https://www.youtube.com/@townsends) A channel dedicated to exploring the 18th Century lifestyle.
