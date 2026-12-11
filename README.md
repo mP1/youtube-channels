@@ -254,6 +254,7 @@ A simple list with rough categorizations.
 - [PixelOverlord](https://www.youtube.com/@PixelOverloadChannel) Hello! I make pixel based artworks for games and for fun. Enjoy!
 - [Pixel Pete](https://www.youtube.com/c/PeterMilko) I'm an Indie game dev here to help!
 - [Raeleus](https://www.youtube.com/@raeleus)Lots of tutorials and resources about LibGFX.
+- [Red Giraffe](https://www.youtube.com/@RedGiraffe404) A technical Unity development channel focused on custom render pipeline creation. Documenting the process of building rendering systems that transform 3D scenes into stylized pixel art, sharing code, techniques, and problem-solving approaches along the way.
 - [Retronator](https://www.youtube.com/@Retronator) Home of Pixel Art Academy, an adventure game for learning how to draw.
 - [Sebastian Lague](https://www.youtube.com/c/SebastianLague) Explore maths, code in 3D
 - [ShawcatDev](https://www.youtube.com/@ShawcatDev] Godot) game development diary
