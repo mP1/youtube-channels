@@ -161,6 +161,7 @@ A simple list with rough categorizations.
 - [TayoAinaFilms](https://www.youtube.com/@TayoAinaFilms) Passionate Filmmaker and Storyteller with a vision to tell stories that challenge the status quo and inspire others to do what inspires them so we can change the world together.
 - [Tomas Pueyo](https://www.youtube.com/@tomas_pueyo) Unravel how the world works today to navigate the world of tomorrow
 - [WanderingTurnip](https://www.youtube.com/@wanderingturnip) Letting my mind and feet wander, and filming the process. Big fan of mill chimneys, cheap houses and dry stone walls. Not very good at a 9-5 career
+- [WarFronts](https://www.youtube.com/@warographics643)
 - [WELT](https://www.youtube.com/@WELTDocumentary/) Documentaries about various contemporary news items from Germany
 
 ## Electronics
