@@ -504,6 +504,7 @@ A simple list with rough categorizations.
 - [BBC Earth](https://www.youtube.com/@bbcearth)
 - [Bioark](https://www.youtube.com/@bioark1910) A new project from RealLifeLore. The same kinds of videos, just all about animals, animal facts and biology
 - [Forrest Galante](https://www.youtube.com/@ForrestGalante) Forrest Galante is a world-renowned wildlife biologist and TV Host. His mission is to inspire and educate people about animals and adventure through the media, including hosting programs on Discovery Channel, on-camera expert interviews, and production of his own wildlife and natural history shows.
+- [Into the Wild Films](https://www.youtube.com/@IntotheWildFilms) Dive into the heart of Australia's wild beauty with our nature documentaries. Our goal is to bring the breathtaking landscapes and extraordinary wildlife of this country to your screen, blending entertainment with insight. Through our films, we aim to deepen appreciation for the natural world and inspire action to protect it.
 - [Nature](https://www.youtube.com/@NatureVideoChannel/) Films from Nature, the international journal of science. See amazing experiments, meet the scientists behind them, and get the scoop from our expert journalists.
 
 ## Planes
