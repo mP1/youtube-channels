@@ -611,6 +611,7 @@ A simple list with rough categorizations.
 - [ShoryuGame](https://www.youtube.com/@ShoryuGame) Telling the stories of fighting games ... and more
 - [Smoke Monster](https://www.youtube.com/c/SmokeMonster) The source for MiSTER FPGA emulation, flash carts and more.
 - [SNES Drunk](https://www.youtube.com/c/SNESdrunk) Mostly SNES, but lots of extra goodness like ROM Hacks, etc
+- [Spinal Nerd](https://www.youtube.com/@spinal_nerd)
 - [Strafefox](https://www.youtube.com/c/strafefox) Beautiful history of old arcade and console games.
 - [System of Levers](https://www.youtube.com/@systemoflevers) Hello I'm Jesse and I'm solving problems no one else seems to be having. GameBoys, programming, electronics, whatever I can think of!
 - [The1SunshineFeeler](https://www.youtube.com/@The1SunshineFeeler) Bringing mysteries to light… about retro games
