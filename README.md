@@ -276,6 +276,7 @@ A simple list with rough categorizations.
 
 # Gaming
 
+- [Caddicarus](https://www.youtube.com/@Caddicarus) I'm Caddy, I do long stupid videos where I run over my own head and drown myself
 - [ConversationsWithCurtis](https://www.youtube.com/@ConversationsWithCurtis/) Welcome to "Conversations With Curtis" -- where we unbox the archives of gaming history.
 - [MrSujano](https://www.youtube.com/@MrSujano) I'm a gaming and technology journalist bringing you the latest and greatest news from around the world. I do my best to create daily videos from wherever I am - even when I'm camping off-grid.
 - [Nerdemia](https://www.youtube.com/@Nerdemia) A celebration of video games and movies, focusing on the cool, silly, and bizarre aspects of both industries.
