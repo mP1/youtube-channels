@@ -101,6 +101,7 @@ A simple list with rough categorizations.
 
 ## Cricket
 
+- [Charlie Cooke](https://www.youtube.com/@charliecooke4011)
 - [Cricket Correspondent](https://www.youtube.com/@CricketCorrespondent) I make videos about Cricket sometimes. But mostly I do not make videos at all.
 - [Cricket Machine](https://www.youtube.com/@CricketMachineZA) Cricket. All day. Every day. Subscribe for cricket info, laws, highlights and more!
 - [Cricket Uncovered](https://www.youtube.com/@Cricketuncoverd) For exciting Cricket Videos subscribe us.
