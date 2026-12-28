@@ -151,6 +151,7 @@ A simple list with rough categorizations.
 - [NHK WORLD-JAPAN](https://www.youtube.com/@NHKWORLDJAPAN) NHK WORLD -JAPAN is the international broadcast service of NHK, Japan's sole and one of the biggest public broadcasters in the world. NHK WORLD-JAPAN provides latest information and a wide variety of programming on Japan, Asia and the rest of the world 24 hours a day. Here you will find trailers of our recommended programs.
 - [Nippon Television News Japan](https://www.youtube.com/@NipponTVNews24Japan) NIPPON TV NEWS 24 JAPAN is the news of Nippon Television (NTV), Japan's leading and oldest commercial broadcast network established in 1952,and started broadcast in 1953. We distribute some news in Spanish,Hindi,Chinese and other languages as well.
   Nippon TV, based in Tokyo brings news from all over Japan. ●The big clock was designed by Miyazaki Hayao from Studio Ghibli, which has had a long and strong relationship in making movies and that NTV had acquired its shares in 2023.
+- [NYT Wirecutter](https://www.youtube.com/@wirecutter) We’ve been personally testing and reviewing products since 2011 to help you shop smartly. When you buy through our links, we may earn a commission.
 - [Professor James Ker Lindsay](https://www.youtube.com/@JamesKerLindsay) International conflicts, disputes, relations and origins
 - [Sam Bentley](https://www.youtube.com/@itsSamBentley) Good news and innovative solutions you may not have heard about!
 - [Sam Szuchan](https://www.youtube.com/@szuchans) Power, institutions, and the systems shaping the world.
