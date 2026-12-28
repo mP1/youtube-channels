@@ -510,6 +510,7 @@ A simple list with rough categorizations.
 ## Nature
 
 - [AnimaLogic](https://www.youtube.com/c/animalogic) Animalogic, your field guide to the animal kingdom.
+- [Australian Geographic](https://www.youtube.com/@ausgeo) The very best of Australia's wildlife, culture, people and places. It's in our nature. Subscribe to the AusGeo YouTube channel for regular videos showcasing the people, places and wildlife that make Australia so great!
 - [BBC Earth](https://www.youtube.com/@bbcearth)
 - [Bioark](https://www.youtube.com/@bioark1910) A new project from RealLifeLore. The same kinds of videos, just all about animals, animal facts and biology
 - [Forrest Galante](https://www.youtube.com/@ForrestGalante) Forrest Galante is a world-renowned wildlife biologist and TV Host. His mission is to inspire and educate people about animals and adventure through the media, including hosting programs on Discovery Channel, on-camera expert interviews, and production of his own wildlife and natural history shows.
