@@ -545,6 +545,8 @@ A simple list with rough categorizations.
 - [Ansimuz](https://www.youtube.com/@ansimuz) Get ready to step into a time machine and journey back to the golden age of gaming! As a game developer with a passion for all things retro, I'm on a mission to keep the spirit of classic games alive.
 - [ArcadeAttack](https://www.youtube.com/@ArcadeAttack/videos) Lots of interviews with industry legends lately.
 - [A S](https://www.youtube.com/@AS-tq4co) Apple iigs
+- [BIG EVIL CORPORATION](https://www.youtube.com/@bigevilcorp) A UK videogames studio creating brand new games for retro consoles.
+  Currently working on TANGLEWOOD for the SEGA Mega Drive/Genesis: http://www.tanglewoodgame.com
 - [Bill Harbison](https://www.youtube.com/@MrHarbonaut) Welcome to the channel! I’m Bill Harbison, a veteran game artist with a career stretching from the pixels of the 8-bit era to today’s modern 3D pipelines. Best known for my time at the legendary Ocean Software, where I brought classic titles to life on the ZX Spectrum, Amiga, and C64.
 - [BitBeamCannon](https://www.youtube.com/@bitbeamcannon2468) BitBeamCannon is a small independent game studio dedicated to making retro arcade and console style games highly inspired by the 8 and 16 bit era of video games. BitBeamCannon was founded by two veteran pixel artists, Michael Parent and Corey Annis.
 - [BitmapBooks](https://www.youtube.com/@BitmapBooks) Founded by graphic designer Sam Dyer, Bitmap Books is an award-winning independent publisher of retro gaming books. The company aims to celebrate the software, hardware, developers, and code shops that laid down the foundations for the billion-dollar industry we know and love today.
