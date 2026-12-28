@@ -120,6 +120,8 @@ A simple list with rough categorizations.
 
 ## Current Affairs
 
+- [ABC Australia](https://www.youtube.com/@abcaustralia) Stories from an Australian perspective about people, places, politics, culture, wildlife and social issues.
+  The ABC is the independent source of Australian stories, conversations and culture. You can find more great content on our website https://www.abc.net.au.
 - [ABCNewsIndepth](https://www.youtube.com/@ABCNewsIndepth) Welcome to ABC News In-depth, where you'll find our long-form journalism and explainers to help you understand what's going on in the world around you.
 - [Al Jazeera English](https://www.youtube.com/@aljazeeraenglish) #AlJazeeraEnglish, we focus on people and events that affect people's lives. We bring topics to light that often go under-reported, listening to all sides of the story and giving a 'voice to the voiceless.'
   Our impartial, fact-based reporting wins worldwide praise and respect. It is our unique brand of #journalism that the world has come to rely on.
