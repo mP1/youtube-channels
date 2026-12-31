@@ -162,6 +162,7 @@ A simple list with rough categorizations.
   Nippon TV, based in Tokyo brings news from all over Japan. ●The big clock was designed by Miyazaki Hayao from Studio Ghibli, which has had a long and strong relationship in making movies and that NTV had acquired its shares in 2023.
 - [NYT Wirecutter](https://www.youtube.com/@wirecutter) We’ve been personally testing and reviewing products since 2011 to help you shop smartly. When you buy through our links, we may earn a commission.
 - [Professor James Ker Lindsay](https://www.youtube.com/@JamesKerLindsay) International conflicts, disputes, relations and origins
+- [Reuters](https://www.youtube.com/@Reuters) Reuters brings you the latest breaking news, business and finance video from around the world. Since our founding in 1851, we have been known globally for unparalleled accuracy and impartiality.
 - [Sam Bentley](https://www.youtube.com/@itsSamBentley) Good news and innovative solutions you may not have heard about!
 - [Sam Szuchan](https://www.youtube.com/@szuchans) Power, institutions, and the systems shaping the world.
 - [SearchParty](https://www.youtube.com/@Search-Party) Search Party is a new independent video journalism project that will investigate and decode the most important and complicated news around geopolitics and global sports.
