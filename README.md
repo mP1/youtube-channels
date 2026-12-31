@@ -104,6 +104,10 @@ A simple list with rough categorizations.
 - [Charlie Cooke](https://www.youtube.com/@charliecooke4011)
 - [Cricket Correspondent](https://www.youtube.com/@CricketCorrespondent) I make videos about Cricket sometimes. But mostly I do not make videos at all.
 - [Cricket Machine](https://www.youtube.com/@CricketMachineZA) Cricket. All day. Every day. Subscribe for cricket info, laws, highlights and more!
+- [Cricket Restored](https://www.youtube.com/@CricketRestoredYT) Cricket Restored brings historic cricket footage back to life — restored, colourised and enhanced in 4K.
+  Explore rare archival cricket footage from the earliest days of the game through the golden age of Test cricket. From early 1900s cricket and historic Ashes encounters to legendary players, famous grounds and the era of Don Bradman, each film is carefully restored for a new generation.
+  Expect vintage cricket footage from Australia, England and beyond, including early Test cricket, historic players, spectators, training sessions and remarkable moments captured more than a century ago.
+  Using modern restoration techniques including colourisation, image enhancement and 4K upscaling, Cricket Restored preserves the character of the original films while making cricket history feel alive again.
 - [Cricket Uncovered](https://www.youtube.com/@Cricketuncoverd) For exciting Cricket Videos subscribe us.
   We bring match Recaps, Player Stories and more..
 - [Robelinda](https://www.youtube.com/@robelinda) The one place for cricket videos
