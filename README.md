@@ -584,6 +584,7 @@ A simple list with rough categorizations.
 - [Jimmy Breck-McKye](https://www.youtube.com/@jbreckmckye) PSOne fanatic
 - [Johnny Grafx](https://www.youtube.com/@Johnnygrafx) A nerdy millennial exploring weird and underrated obscurities from the late 80s, 90s, and early 2000s... and is pretty okay at it.
 - [Jordan HJ](https://www.youtube.com/@JordanHJ) History of many of the past great games and more
+- [Lazy Devs](https://www.youtube.com/@LazyDevs) Lazy Devs Academy is a channel dedicated to newcomer-friendly Game Development tutorials. We take you step by step trough your first simple projects and make sure to focus on fun and creativity so you can start making your own games soon.
 - [LowSpecGamer](https://www.youtube.com/c/LowSpecGamer) Mostly a technical overview of old consoles.
 - [LunaMorley](https://www.youtube.com/@lunamorley) Here you'll find video essays about video games, film, and whatever else I feel like talking about. I like to speak from a place of experience as an independent game designer and creator myself. I have a passion for all things creative and you might even see some of my personal projects here too.
 - [Luxocrates](https://www.youtube.com/@luxocrates) Exploring technology’s lost arts through classic arcade gaming.
