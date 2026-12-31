@@ -475,6 +475,9 @@ A simple list with rough categorizations.
 - [StPeters Cooks River](https://www.youtube.com/@stpeterscooksriver1873) Postcards of many of sydney's suburbs / communities.
 - [StreetGems](https://www.youtube.com/@Street-Gems) Street Gems is a channel about fascinating historical places.  The focus is on antiquity and the Mediterranean world, but other periods and regions will also be explored. Whether it's documentaries or travel vlogs, the focus will always be on history and world heritage.
 - [Sydney History](https://www.youtube.com/@SydneyHistory) Lots of old black and white videos of Old Sydney
+- [SYD LOOK AGAIN](https://www.youtube.com/@SydneyLookAgain) Local Sydneysider looks back at the history of Sydney.
+  SYD LOOK AGAIN explores the stories behind the city’s historic buildings, streets and landmarks — from grand town halls and harbour icons to the little sandstone buildings you pass every day.
+  Discover who built them, how they changed, and the people whose lives shaped the places we know today. Expect architectural details, forgotten stories and clearly sourced history, brought to life through original visuals and narration.
 - [Tasting History](https://www.youtube.com/@TastingHistory) Love Food? Can't get enough of History? Then you've come to the right place.
 - [TheBudgetMuseum](https://www.youtube.com/@TheBudgetMuseum) Welcome! I am an amateur paleontologist wishing to educate and entertain folks online by showing them the incredible world of paleontology and zoology! Looking through all of natural history, from Dinosaurs to Denisovans, and Mammoths to Manatees, I hope you learn and laugh a little while you look through The Budget Museum.
 - [The Cold War TV](https://www.youtube.com/@TheColdWarTV) The cold war after WWII and the fall of Communism
