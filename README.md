@@ -563,6 +563,7 @@ A simple list with rough categorizations.
   Here you'll find gameplay, new releases, development updates and behind-the-scenes looks at the challenges of getting these games onto the MEGA65.
   The cores build on the work of talented FPGA developers and open-source projects, including Jotego's JTCORES and titles from the official MiSTer project, running on the MiSTer2MEGA65 framework. Full credit goes to the original developers whose work makes them possible. The native ports also owe a lot to the MEGA65 and C64 community's tools, including m65dbg, C64 Studio and others.
 - [Bloggos Pow](https://www.youtube.com/@BloggosPow) Playing and talking at you about retrogames. Occasionally sentimental, often unrehearsed.
+- [Calvinbrine Nestoris](https://www.youtube.com/@calvinbrinenestoris2357) Hello! My name is Calvin, and I like Nintendo games probably a little too much. So, what better way to vent that love of Metroid sh*t than to rant about it on the internet?
 - [Coding secrets](https://www.youtube.com/c/CodingSecrets) More videos from GameHut.
 - [Colin Hoad](https://www.youtube.com/@ColinHoad) Hello! I'm Colin and I make videos about my love of all things Acorn - the BBC Micro, BBC Master, Acorn Electron and all the games and software these mighty machines are capable of running. I got my first Acorn Electron at the age of 4 and have been playing and programming with Acorn machines ever since.
 - [Daniel Ibberson](https://www.youtube.com/c/djslopesroom) Anthology of games and arcade machines.
