@@ -650,6 +650,7 @@ A simple list with rough categorizations.
 - [The1SunshineFeeler](https://www.youtube.com/@The1SunshineFeeler) Bringing mysteries to light… about retro games
 - [Tobi](https://www.youtube.com/@GameofTobi) Gameboy and SNES Mario 3D and more
 - [Unbroken Software, LLC](https://www.youtube.com/@UnbrokenSoftwareLLC) Unbroken Software is a development company best known for creating LaunchBox, a box-art-based frontend for DOSBox, emulation, and Windows games.
+- [Uno DOS Tres - Retro](https://www.youtube.com/@unodostresretro) deep dives and hidden gems from the golden era of MS-DOS gaming. relive the classics of 80s and 90s PC gaming, from pixelated RPGs to iconic point-and-click adventures.
 - [Vitor Vilela](https://www.youtube.com/@HackerVilela) Welcome to my channel. I upload random videos, usually related to SNES ROM hacking.
 - [Video Game Esoterica](https://www.youtube.com/@VideoGameEsoterica)
 - [VooD](https://www.youtube.com/@VooD)
